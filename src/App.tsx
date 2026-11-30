@@ -6,6 +6,7 @@ import {
   Heart,
   HeartHandshake,
   Mail,
+  Instagram,
   MapPin,
   Menu,
   PawPrint,
